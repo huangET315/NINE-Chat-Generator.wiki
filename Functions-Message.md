@@ -1,1 +1,0 @@
-This page includes every function underneath Message category
