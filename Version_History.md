@@ -1,6 +1,7 @@
 This page including version history for each big version (not including minor bug fix)
 
 - [V 1.X](#V-1X)
+    - [V 1.5](#v-15)
     - [V 1.4](#v-14)
     - [V 1.3](#v-13)
     - [V 1.2](#v-12)
@@ -9,6 +10,11 @@ This page including version history for each big version (not including minor bu
 ----
 
 # V 1.X
+## V 1.5
+- Added Emote feature and related function
+    - Use Add Emote to upload an image
+    - Use function [emote](https://github.com/huangET315/NINE-Chat-Generator/wiki/Function#emote) to let speaker send emote / image
+----
 ## V 1.4
 - Added Function Hint feature
     - A new Hint Box has been added on the top of script section
