@@ -13,7 +13,7 @@ This page including version history for each big version (not including minor bu
 ## V 1.5
 - Added Emote feature and related function
     - Use Add Emote to upload an image
-    - Use function [emote](https://github.com/huangET315/NINE-Chat-Generator/wiki/Function#emote) to let speaker send emote / image
+    - Use function [emote](https://github.com/huangET315/NINE-Chat-Generator/wiki/Functions#emote) to let speaker send emote / image
 ----
 ## V 1.4
 - Added Function Hint feature
