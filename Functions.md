@@ -5,6 +5,7 @@ All functions were divided into three categories: [Message](Message), [Setting](
 - [Message](#Message)
     - [speak](#speak)
     - [system](#system)
+    - [emote](#emote)
 - [Setting](#Setting)
     - [setPOV](#setPOV)
 - [Control](#Control)
@@ -47,6 +48,23 @@ Show a system message in chat
 ### Examples:
 > system('"Zero" removed "NEON" from "Casual Chat"')  
 > system('"NEON" added "NEON" into "Casual Chat"')  
+
+----
+
+## emote
+Let a speaker send an emote in chat
+
+### Syntax
+> emote(speakerIndex, emoteIndex)
+
+### Paraments
+| Parament | Type | Note |
+| -------- | ------- | ------- |
+| `speakerIndex` | `integer` | The index of the speaker. |
+| `emoteIndex` | `integer` | The index of the emote. |
+
+### Examples:
+> emote(0, 1)
 
 ----
 
