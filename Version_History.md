@@ -1,6 +1,7 @@
 This page including version history for each big version (not including minor bug fix)
 
 - [V 1.X](#V-1X)
+    - [V 1.4](#v-14)
     - [V 1.3](#v-13)
     - [V 1.2](#v-12)
     - [V 1.1](#v-11)
@@ -8,7 +9,12 @@ This page including version history for each big version (not including minor bu
 ----
 
 # V 1.X
-
+## V 1.4
+- Added Function Hint feature
+    - A new Hint Box has been added on the top of script section
+    - It will show a simple description + an example
+    - The style is pretty scribbled so please give me some feedback with this! You could find me in the Tribe Nine Forever discord or HuangET#1752
+----
 ## V 1.3
 - Temporary abandon "Export as video" feature, that requrie a fully rebuild on the animation system
 - Added Jump To button
