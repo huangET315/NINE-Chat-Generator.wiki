@@ -1,6 +1,7 @@
 This page including version history for each big version (not including minor bug fix)
 
 - [V 1.X](#V-1X)
+    - [V 1.6](#v-16)
     - [V 1.5](#v-15)
     - [V 1.4](#v-14)
     - [V 1.3](#v-13)
@@ -10,6 +11,12 @@ This page including version history for each big version (not including minor bu
 ----
 
 # V 1.X
+## V 1.6
+- Replace Function Hint with new Command Browser
+    - See commands in categories
+    - Click for a detailed introduction
+- Remove Jump To's target input box
+----
 ## V 1.5
 - Added Emote feature and related function
     - Use Add Emote to upload an image
