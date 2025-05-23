@@ -1,7 +1,8 @@
 This page including version history for each big version (not including minor bug fix)
 
 - [V 1.X](#V-1X)
-    - [V 1.6](#v-16)
+    - [V 1.7](#v-17---error--debug-update)
+    - [V 1.6](#v-16---ui--hint-update)
     - [V 1.5](#v-15)
     - [V 1.4](#v-14)
     - [V 1.3](#v-13)
@@ -11,7 +12,11 @@ This page including version history for each big version (not including minor bu
 ----
 
 # V 1.X
-## V 1.6
+## V 1.7 - Error & Debug Update
+- Added more detailed error report and basic error diagnosis
+- Updated Play button logic, now it will have a instance debug run before actuall run, so any fatial error exist in script will be reported before actual run
+----
+## V 1.6 - UI & Hint Update
 - Replace Function Hint with new Command Browser
     - See commands in categories
     - Click for a detailed introduction
