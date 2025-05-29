@@ -1,6 +1,7 @@
 This page including version history for each big version (not including minor bug fix)
 
 - [V 1.X](#V-1X)
+    - [V 1.8](#v-18---async-the-future-update)
     - [V 1.7](#v-17---error--debug-update)
     - [V 1.6](#v-16---ui--hint-update)
     - [V 1.5](#v-15)
@@ -10,8 +11,12 @@ This page including version history for each big version (not including minor bu
     - [V 1.1](#v-11)
 
 ----
-
 # V 1.X
+## V 1.8 - Async the Future Update
+- Added a pair of Setting commands: `startTyping` and `stopTyping`
+    - They could be used to manually let a speaker start (and stop) typing without blocking other commands
+- This is also an adaptation update that meant to prepare for the potential embed of this generator into MediaWiki
+----
 ## V 1.7 - Error & Debug Update
 - Added more detailed error report and basic error diagnosis
 - Updated Play button logic, now it will have a instance debug run before actuall run, so any fatal error exist in script will be reported before actual run
